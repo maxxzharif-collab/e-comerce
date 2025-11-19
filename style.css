@@ -1,93 +1,263 @@
-#logo { 
-    color:#484848;
-;
-}
-#navbar {
-    color:#484848 ;
-}
-.hero {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 80px 120px;
+/* ========== General Styles ========== */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    color: #484848;
 }
 
-.hero-left h1 {
-    font-size: 55px;
-    font-weight: 700;
-    line-height: 1.2;
-    color: #1a1a1a;
+a {
+    text-decoration: none;
 }
 
-.hero-left h1 span {
-    color: #1a73e8;
-    border-bottom: 4px solid #1a73e8;
+/* ========== Navbar ========== */
+#navbar, #RentCars {
+    color: #484848;
+    cursor: pointer;
 }
-.upperdiv {
-    font-size: 14px;
-    font-weight: 700;
-    color: #666;
+
+.navbar-nav .nav-item {
+    margin-right: 15px;
+    font-weight: 600;
 }
-.lowerdiv {
-    font-size: 15px;
-    font-weight: 500;
-    color: #333;
+
+/* ========== Hero Section ========== */
+.hero-section {
+    padding: 60px 0;
 }
-.search-box {
-    background: #ffffff;
-    border-radius: 60px;
-    box-shadow: 0 10px 35px rgba(0,0,0,0.07);
-    padding: 25px 35px;
-    margin-top: -35px;
-    position: relative;
-    z-index: 20;
-}
+
 .hero-title {
-    font-size: 52px;
+    font-size: 55px;
     font-weight: 800;
     line-height: 1.2;
     color: #0b1c39;
 }
+
 .hero-title span {
     color: #226CE0;
+    border-bottom: 4px solid #226CE0;
 }
+
 .hero-sub {
     font-size: 17px;
     color: #555;
     margin-top: 15px;
 }
-#audi  {
-    margin-left: -100px;
+
+.store-buttons img {
+    height: 60px;
+    cursor: pointer;
 }
 
-.hero-section { padding: 60px 0; }
-.app-image { max-width: 100%; }
-.phone-frame { width: 100%; }
-@media (max-width: 768px) {
-.hero-text { text-align: center; }
-.store-buttons { justify-content: center !important; }
+/* Car Image */
+.car-img {
+    max-width: 100%;
 }
-.footer {
-    background: #0b1c39;
-    color: #ffffff;
-    padding: 60px 0;
+
+/* ========== Search Box ========== */
+.search-box {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.07);
+    padding: 25px 35px;
+    margin-top: -35px;
+    position: relative;
+    z-index: 20;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
 }
-.footer h5 {
+
+.upperdiv {
+    font-size: 14px;
+    font-weight: 700;
+    color: #666;
+}
+
+.lowerdiv {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+}
+
+.search-btn {
+    padding: 10px 25px;
+    border-radius: 10px;
+    background: #226CE0;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* ========== Steps Section ========== */
+.steps h3 {
+    color: #226CE0;
     font-weight: 700;
 }
+
+.steps h1 {
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.step-box {
+    width: 220px;
+}
+
+.step-box h3 {
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.step-box p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ========== Features / Why Choose Us ========== */
+.feature-box {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.icon-box img {
+    width: 45px;
+}
+
+.feature-box h5 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.feature-box p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ========== Popular Cars ========== */
+.card h5 {
+    font-weight: 700;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.card .btn {
+    font-weight: 600;
+}
+
+/* ========== Testimonial ========== */
+.testimonial-card {
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.testimonial-card img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.testimonial-content h5 {
+    font-weight: 700;
+}
+
+/* ========== App Download Section ========== */
+.store-buttons img {
+    height: 55px;
+}
+
+/* ========== Footer ========== */
+.footer {
+    background: #0b1c39;
+    padding: 60px 0;
+    color: #ffffff;
+}
+
+.footer h5 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
 .footer a {
-    color: #ddd;
+    color: #ccc;
     text-decoration: none;
     display: block;
     margin-bottom: 8px;
     transition: 0.3s;
 }
+
 .footer a:hover {
     color: #fff;
 }
+
 .footer-bottom {
     background: #071125;
     padding: 18px 0;
-    color: #aaa;
     text-align: center;
+    color: #aaa;
+}
+
+/* ========== Responsive Breakpoints ========== */
+@media (max-width: 991px) {
+    .hero-title {
+        font-size: 38px;
+        text-align: center;
+    }
+    .hero-sub {
+        text-align: center;
+    }
+    .store-buttons {
+        justify-content: center;
+    }
+    .search-box {
+        flex-direction: column;
+        text-align: center;
+    }
+    .search-btn {
+        width: 100%;
+    }
+    .feature-box {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .testimonial-card {
+        text-align: center;
+    }
+    .testimonial-card img {
+        border-radius: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 32px;
+    }
+    .car-img {
+        display: none;
+    }
+    .search-box {
+        gap: 15px;
+    }
+    .store-buttons img {
+        width: 140px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 28px;
+    }
+    .search-box {
+        padding: 15px;
+    }
+    .search-btn {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
 }
